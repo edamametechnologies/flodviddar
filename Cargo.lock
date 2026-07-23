@@ -1103,7 +1103,7 @@ dependencies = [
 
 [[package]]
 name = "flodbadd"
-version = "1.4.2"
+version = "1.7.0"
 dependencies = [
  "anyhow",
  "arc-swap",
