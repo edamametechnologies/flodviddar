@@ -1,6 +1,6 @@
 # Flodviddar vs EDAMAME Posture
 
-Comparison between Flodviddar (open-source) and EDAMAME Posture (proprietary).
+Comparison between Flodviddar and EDAMAME Posture. The source of both is open (Apache-2.0); EDAMAME Posture's binaries also include the EDAMAME core, which is closed source.
 
 ## Summary
 
@@ -12,7 +12,7 @@ Comparison between Flodviddar (open-source) and EDAMAME Posture (proprietary).
 
 | Feature | Flodviddar | EDAMAME Posture |
 |---------|-----------|-----------------|
-| **License** | MIT | Proprietary |
+| **License** | Apache-2.0 | Apache-2.0 source; the binaries include the closed-source EDAMAME core |
 | **Packet capture** | ✓ | ✓ |
 | **Custom whitelists** | ✓ | ✓ |
 | **Blacklist enforcement** | ✓ | ✓ |
@@ -60,7 +60,7 @@ wait && sudo flodviddar scan 30 --custom-whitelist whitelist.json
 
 ### Choose Flodviddar
 
-- You need open-source tooling with code visibility
+- You need tooling whose whole source is open
 - You want bash integration without platform lock-in
 - You only need network monitoring
 - You prefer manual control

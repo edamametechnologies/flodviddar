@@ -58,7 +58,7 @@ All guards from flodbadd properly utilized:
 ✅ Compatible whitelist JSON format
 ✅ Shares threat intelligence databases
 ✅ References EDAMAME Hub for centralized management option
-✅ Properly positioned as open-source alternative
+✅ Properly positioned as the alternative whose whole source is open
 
 ## Project Completeness
 

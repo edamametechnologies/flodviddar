@@ -204,7 +204,7 @@ See `examples/` for complete integration templates.
 
 ## Whitelist System
 
-Flodviddar uses the same whitelist format as EDAMAME Posture, enabling interoperability between open-source and proprietary tools.
+Flodviddar uses the same whitelist format as EDAMAME Posture, so one file works with both tools.
 
 ### Whitelist Structure
 
@@ -286,7 +286,7 @@ See `ARCHITECTURE.md` for implementation details.
 
 ## Relation to EDAMAME Posture
 
-Flodviddar provides a focused, open-source alternative to the network monitoring capabilities of [EDAMAME Posture](https://github.com/edamametechnologies/edamame_posture). Both tools:
+Flodviddar is a focused alternative to the network monitoring capabilities of [EDAMAME Posture](https://github.com/edamametechnologies/edamame_posture), and all of its source is open. Both tools:
 
 - Use the same Flodbadd library for packet capture
 - Share the same whitelist/blacklist JSON format
@@ -297,14 +297,14 @@ Flodviddar provides a focused, open-source alternative to the network monitoring
 
 | Aspect | Flodviddar | EDAMAME Posture |
 |--------|-----------|-----------------|
-| **License** | MIT (open source) | Proprietary |
+| **License** | Apache-2.0 | Apache-2.0 source; the binaries include the closed-source EDAMAME core |
 | **Scope** | Network monitoring only | Complete security posture |
 | **Integration** | Pure bash scripts | GitHub Action + CLI |
 | **Features** | Traffic monitoring, whitelists | 200+ security checks, auto-remediation |
 | **Management** | Local only | Optional EDAMAME Hub integration |
 
 **When to use Flodviddar:**
-- You need open-source network monitoring
+- You need network monitoring whose whole source is open
 - You want maximum flexibility with bash integration
 - You only need supply chain attack detection
 - You prefer local-only operation
@@ -356,7 +356,7 @@ flodviddar scan 300 --custom-whitelist policy.json --output report
 - Root/sudo privileges for packet capture
 
 **Build:**
-- Rust 1.70+
+- Rust, at the version `rust-toolchain.toml` pins (`rustup toolchain install` in this directory installs it)
 - cargo
 
 **Runtime:**
